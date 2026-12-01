@@ -1,0 +1,11 @@
+{
+  "client_id": "https://roliphant747.github.io/clearpath-oauth-client/sec-morning-update.json",
+  "client_name": "SEC Morning Update",
+  "redirect_uris": [
+    "https://script.google.com/macros/d/1KdyDJ_yRSlPe1fgC9DpoDbzISpcDmwMsTDe2j19Ggdij8BKhr4-oR5vC/usercallback"
+  ],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none",
+  "scope": "reports offline_access"
+}
